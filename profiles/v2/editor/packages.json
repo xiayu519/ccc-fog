@@ -1,0 +1,14 @@
+{
+  "disable-packages": {
+    "C:\\Users\\JuYou-123\\": {
+      "CocosCreator\\builtin-extensions\\3": {
+        "8": {
+          "7\\cocos-service": {
+            "name": "cocos-service",
+            "time": 1772501998552
+          }
+        }
+      }
+    }
+  }
+}
